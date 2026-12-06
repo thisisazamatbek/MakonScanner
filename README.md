@@ -1,1 +1,1 @@
-# Makon-Scanner
+# MakonScanner
